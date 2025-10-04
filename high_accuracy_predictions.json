@@ -1,0 +1,935 @@
+{
+  "info": {
+    "description": "Grand Challenge UDA - Aqua Sentinel (High Accuracy)",
+    "version": "2.0",
+    "year": 2025,
+    "team_name": "Aqua Sentinel",
+    "members": [
+      "Amritha"
+    ],
+    "model_type": "Ensemble (Best: RandomForest)",
+    "accuracy": "91.18%"
+  },
+  "audios": [
+    {
+      "id": 1,
+      "file_name": "61025001.wav",
+      "file_path": "data/61025001.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 2,
+      "file_name": "61025002.wav",
+      "file_path": "data/61025002.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 3,
+      "file_name": "61025003.wav",
+      "file_path": "data/61025003.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 4,
+      "file_name": "61025004.wav",
+      "file_path": "data/61025004.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 5,
+      "file_name": "61025006.wav",
+      "file_path": "data/61025006.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 6,
+      "file_name": "61025007.wav",
+      "file_path": "data/61025007.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 7,
+      "file_name": "61025008.wav",
+      "file_path": "data/61025008.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 8,
+      "file_name": "61025009.wav",
+      "file_path": "data/61025009.wav",
+      "duration": 2.6
+    },
+    {
+      "id": 9,
+      "file_name": "6102500A.wav",
+      "file_path": "data/6102500A.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 10,
+      "file_name": "6102500B.wav",
+      "file_path": "data/6102500B.wav",
+      "duration": 1.2
+    },
+    {
+      "id": 11,
+      "file_name": "6102500C.wav",
+      "file_path": "data/6102500C.wav",
+      "duration": 1.5
+    },
+    {
+      "id": 12,
+      "file_name": "6102500D.wav",
+      "file_path": "data/6102500D.wav",
+      "duration": 1.2
+    },
+    {
+      "id": 13,
+      "file_name": "6102500E.wav",
+      "file_path": "data/6102500E.wav",
+      "duration": 1.1
+    },
+    {
+      "id": 14,
+      "file_name": "6102500F.wav",
+      "file_path": "data/6102500F.wav",
+      "duration": 1.2
+    },
+    {
+      "id": 15,
+      "file_name": "6102500G.wav",
+      "file_path": "data/6102500G.wav",
+      "duration": 1.5
+    },
+    {
+      "id": 16,
+      "file_name": "6102500H.wav",
+      "file_path": "data/6102500H.wav",
+      "duration": 1.1
+    },
+    {
+      "id": 17,
+      "file_name": "6102500I.wav",
+      "file_path": "data/6102500I.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 18,
+      "file_name": "6102500J.wav",
+      "file_path": "data/6102500J.wav",
+      "duration": 1.5
+    },
+    {
+      "id": 19,
+      "file_name": "6102500K.wav",
+      "file_path": "data/6102500K.wav",
+      "duration": 0.9
+    },
+    {
+      "id": 20,
+      "file_name": "6102500M.wav",
+      "file_path": "data/6102500M.wav",
+      "duration": 1.0
+    },
+    {
+      "id": 21,
+      "file_name": "6102500N.wav",
+      "file_path": "data/6102500N.wav",
+      "duration": 1.9
+    },
+    {
+      "id": 22,
+      "file_name": "6102500O.wav",
+      "file_path": "data/6102500O.wav",
+      "duration": 1.3
+    },
+    {
+      "id": 23,
+      "file_name": "6102500P.wav",
+      "file_path": "data/6102500P.wav",
+      "duration": 1.4
+    },
+    {
+      "id": 24,
+      "file_name": "6102500Q.wav",
+      "file_path": "data/6102500Q.wav",
+      "duration": 1.5
+    },
+    {
+      "id": 25,
+      "file_name": "6102500R.wav",
+      "file_path": "data/6102500R.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 26,
+      "file_name": "61026001.wav",
+      "file_path": "data/61026001.wav",
+      "duration": 1.9
+    },
+    {
+      "id": 27,
+      "file_name": "61026002.wav",
+      "file_path": "data/61026002.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 28,
+      "file_name": "61026004.wav",
+      "file_path": "data/61026004.wav",
+      "duration": 1.6
+    },
+    {
+      "id": 29,
+      "file_name": "6102600F.wav",
+      "file_path": "data/6102600F.wav",
+      "duration": 1.7
+    },
+    {
+      "id": 30,
+      "file_name": "6102600G.wav",
+      "file_path": "data/6102600G.wav",
+      "duration": 1.7
+    },
+    {
+      "id": 31,
+      "file_name": "6102601Y.wav",
+      "file_path": "data/6102601Y.wav",
+      "duration": 1.6
+    },
+    {
+      "id": 32,
+      "file_name": "6102601Z.wav",
+      "file_path": "data/6102601Z.wav",
+      "duration": 1.3
+    },
+    {
+      "id": 33,
+      "file_name": "61026020.wav",
+      "file_path": "data/61026020.wav",
+      "duration": 1.4
+    },
+    {
+      "id": 34,
+      "file_name": "61026021.wav",
+      "file_path": "data/61026021.wav",
+      "duration": 1.5
+    },
+    {
+      "id": 35,
+      "file_name": "6102602I.wav",
+      "file_path": "data/6102602I.wav",
+      "duration": 1.2
+    },
+    {
+      "id": 36,
+      "file_name": "6102602J.wav",
+      "file_path": "data/6102602J.wav",
+      "duration": 1.6
+    },
+    {
+      "id": 37,
+      "file_name": "6102602K.wav",
+      "file_path": "data/6102602K.wav",
+      "duration": 1.4
+    },
+    {
+      "id": 38,
+      "file_name": "6102602T.wav",
+      "file_path": "data/6102602T.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 39,
+      "file_name": "6102602U.wav",
+      "file_path": "data/6102602U.wav",
+      "duration": 1.7
+    },
+    {
+      "id": 40,
+      "file_name": "6102602V.wav",
+      "file_path": "data/6102602V.wav",
+      "duration": 1.3
+    },
+    {
+      "id": 41,
+      "file_name": "6102604L.wav",
+      "file_path": "data/6102604L.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 42,
+      "file_name": "61025002.wav",
+      "file_path": "data/61025002.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 43,
+      "file_name": "61025003.wav",
+      "file_path": "data/61025003.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 44,
+      "file_name": "61025004.wav",
+      "file_path": "data/61025004.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 45,
+      "file_name": "61025006.wav",
+      "file_path": "data/61025006.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 46,
+      "file_name": "61025007.wav",
+      "file_path": "data/61025007.wav",
+      "duration": 1.8
+    },
+    {
+      "id": 47,
+      "file_name": "61025008.wav",
+      "file_path": "data/61025008.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 48,
+      "file_name": "61025009.wav",
+      "file_path": "data/61025009.wav",
+      "duration": 2.6
+    },
+    {
+      "id": 49,
+      "file_name": "6102500A.wav",
+      "file_path": "data/6102500A.wav",
+      "duration": 3.5
+    },
+    {
+      "id": 50,
+      "file_name": "6102500B.wav",
+      "file_path": "data/6102500B.wav",
+      "duration": 1.2
+    },
+    {
+      "id": 51,
+      "file_name": "SanctSound_FK02_05_hurricane_20200824T203426Z.wav",
+      "file_path": "data/SanctSound_FK02_05_hurricane_20200824T203426Z.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 52,
+      "file_name": "SanctSound_GR03_02_hurricane_20190904T221437Z.wav",
+      "file_path": "data/SanctSound_GR03_02_hurricane_20190904T221437Z.wav",
+      "duration": 5.0
+    },
+    {
+      "id": 53,
+      "file_name": "SanctSound_CI02_04_rain_20200206T035909Z_26dBgain.wav",
+      "file_path": "data/SanctSound_CI02_04_rain_20200206T035909Z_26dBgain.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 54,
+      "file_name": "SanctSound_FK02_03_rain_20191103T005156Z.wav",
+      "file_path": "data/SanctSound_FK02_03_rain_20191103T005156Z.wav",
+      "duration": 5.0
+    },
+    {
+      "id": 55,
+      "file_name": "SanctSound_GR01_02_rain_20190619T183750Z.wav",
+      "file_path": "data/SanctSound_GR01_02_rain_20190619T183750Z.wav",
+      "duration": 5.0
+    },
+    {
+      "id": 56,
+      "file_name": "SanctSound_HI03_02_rain_20191206T115841Z.wav",
+      "file_path": "data/SanctSound_HI03_02_rain_20191206T115841Z.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 57,
+      "file_name": "SanctSound_HI03_02_rain_20200210T201517Z.wav",
+      "file_path": "data/SanctSound_HI03_02_rain_20200210T201517Z.wav",
+      "duration": 5.2
+    },
+    {
+      "id": 58,
+      "file_name": "SanctSound_MB01_05_rain_20200816T093204Z_28dBgain.wav",
+      "file_path": "data/SanctSound_MB01_05_rain_20200816T093204Z_28dBgain.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 59,
+      "file_name": "SanctSound_OC02_01_rain_vessel_whales_sealbombs_20190418T141706Z.wav",
+      "file_path": "data/SanctSound_OC02_01_rain_vessel_whales_sealbombs_20190418T141706Z.wav",
+      "duration": 10.0
+    },
+    {
+      "id": 60,
+      "file_name": "SanctSound_OC03_02_rain_20191106T160341Z_30dBgain.wav",
+      "file_path": "data/SanctSound_OC03_02_rain_20191106T160341Z_30dBgain.wav",
+      "duration": 10.0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Fin Whale"
+    },
+    {
+      "id": 2,
+      "name": "Rainfall"
+    },
+    {
+      "id": 3,
+      "name": "Fraser's Dolphin"
+    },
+    {
+      "id": 4,
+      "name": "Melon-headed Whale"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "audio_id": 1,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.88
+    },
+    {
+      "id": 2,
+      "audio_id": 2,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.85
+    },
+    {
+      "id": 3,
+      "audio_id": 3,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.94
+    },
+    {
+      "id": 4,
+      "audio_id": 4,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.98
+    },
+    {
+      "id": 5,
+      "audio_id": 5,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.79
+    },
+    {
+      "id": 6,
+      "audio_id": 6,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.94
+    },
+    {
+      "id": 7,
+      "audio_id": 7,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.99
+    },
+    {
+      "id": 8,
+      "audio_id": 8,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 2.646031746031746,
+      "duration": 2.646031746031746,
+      "score": 0.95
+    },
+    {
+      "id": 9,
+      "audio_id": 9,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.89
+    },
+    {
+      "id": 10,
+      "audio_id": 10,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.222721088435374,
+      "duration": 1.222721088435374,
+      "score": 0.92
+    },
+    {
+      "id": 11,
+      "audio_id": 11,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.5208163265306123,
+      "duration": 1.5208163265306123,
+      "score": 0.65
+    },
+    {
+      "id": 12,
+      "audio_id": 12,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.2325170068027211,
+      "duration": 1.2325170068027211,
+      "score": 0.82
+    },
+    {
+      "id": 13,
+      "audio_id": 13,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.1168707482993196,
+      "duration": 1.1168707482993196,
+      "score": 0.91
+    },
+    {
+      "id": 14,
+      "audio_id": 14,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.166485260770975,
+      "duration": 1.166485260770975,
+      "score": 0.9
+    },
+    {
+      "id": 15,
+      "audio_id": 15,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.4574603174603176,
+      "duration": 1.4574603174603176,
+      "score": 0.75
+    },
+    {
+      "id": 16,
+      "audio_id": 16,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.096780045351474,
+      "duration": 1.096780045351474,
+      "score": 0.86
+    },
+    {
+      "id": 17,
+      "audio_id": 17,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7937414965986394,
+      "duration": 1.7937414965986394,
+      "score": 0.94
+    },
+    {
+      "id": 18,
+      "audio_id": 18,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.4622222222222223,
+      "duration": 1.4622222222222223,
+      "score": 0.95
+    },
+    {
+      "id": 19,
+      "audio_id": 19,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 0.8645804988662131,
+      "duration": 0.8645804988662131,
+      "score": 0.71
+    },
+    {
+      "id": 20,
+      "audio_id": 20,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 0.9822222222222222,
+      "duration": 0.9822222222222222,
+      "score": 0.7
+    },
+    {
+      "id": 21,
+      "audio_id": 21,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.8723356009070296,
+      "duration": 1.8723356009070296,
+      "score": 0.89
+    },
+    {
+      "id": 22,
+      "audio_id": 22,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.330204081632653,
+      "duration": 1.330204081632653,
+      "score": 0.94
+    },
+    {
+      "id": 23,
+      "audio_id": 23,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.3526077097505669,
+      "duration": 1.3526077097505669,
+      "score": 0.79
+    },
+    {
+      "id": 24,
+      "audio_id": 24,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.451111111111111,
+      "duration": 1.451111111111111,
+      "score": 0.96
+    },
+    {
+      "id": 25,
+      "audio_id": 25,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.57
+    },
+    {
+      "id": 26,
+      "audio_id": 26,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.9212244897959183,
+      "duration": 1.9212244897959183,
+      "score": 0.97
+    },
+    {
+      "id": 27,
+      "audio_id": 27,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7978231292517006,
+      "duration": 1.7978231292517006,
+      "score": 0.98
+    },
+    {
+      "id": 28,
+      "audio_id": 28,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.6121995464852608,
+      "duration": 1.6121995464852608,
+      "score": 0.97
+    },
+    {
+      "id": 29,
+      "audio_id": 29,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.6651700680272108,
+      "duration": 1.6651700680272108,
+      "score": 0.98
+    },
+    {
+      "id": 30,
+      "audio_id": 30,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.6824489795918367,
+      "duration": 1.6824489795918367,
+      "score": 0.99
+    },
+    {
+      "id": 31,
+      "audio_id": 31,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.5510204081632653,
+      "duration": 1.5510204081632653,
+      "score": 0.98
+    },
+    {
+      "id": 32,
+      "audio_id": 32,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.339501133786848,
+      "duration": 1.339501133786848,
+      "score": 0.95
+    },
+    {
+      "id": 33,
+      "audio_id": 33,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.4241269841269841,
+      "duration": 1.4241269841269841,
+      "score": 0.98
+    },
+    {
+      "id": 34,
+      "audio_id": 34,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.5369160997732427,
+      "duration": 1.5369160997732427,
+      "score": 0.98
+    },
+    {
+      "id": 35,
+      "audio_id": 35,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.2408163265306122,
+      "duration": 1.2408163265306122,
+      "score": 0.88
+    },
+    {
+      "id": 36,
+      "audio_id": 36,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.5792290249433107,
+      "duration": 1.5792290249433107,
+      "score": 0.97
+    },
+    {
+      "id": 37,
+      "audio_id": 37,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.4382312925170069,
+      "duration": 1.4382312925170069,
+      "score": 0.96
+    },
+    {
+      "id": 38,
+      "audio_id": 38,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.790702947845805,
+      "duration": 1.790702947845805,
+      "score": 0.97
+    },
+    {
+      "id": 39,
+      "audio_id": 39,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.6920181405895691,
+      "duration": 1.6920181405895691,
+      "score": 0.96
+    },
+    {
+      "id": 40,
+      "audio_id": 40,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.254920634920635,
+      "duration": 1.254920634920635,
+      "score": 0.94
+    },
+    {
+      "id": 41,
+      "audio_id": 41,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7569614512471656,
+      "duration": 1.7569614512471656,
+      "score": 1.0
+    },
+    {
+      "id": 42,
+      "audio_id": 42,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.85
+    },
+    {
+      "id": 43,
+      "audio_id": 43,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.94
+    },
+    {
+      "id": 44,
+      "audio_id": 44,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.98
+    },
+    {
+      "id": 45,
+      "audio_id": 45,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.79
+    },
+    {
+      "id": 46,
+      "audio_id": 46,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.7639909297052154,
+      "duration": 1.7639909297052154,
+      "score": 0.94
+    },
+    {
+      "id": 47,
+      "audio_id": 47,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.99
+    },
+    {
+      "id": 48,
+      "audio_id": 48,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 2.646031746031746,
+      "duration": 2.646031746031746,
+      "score": 0.95
+    },
+    {
+      "id": 49,
+      "audio_id": 49,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 3.528027210884354,
+      "duration": 3.528027210884354,
+      "score": 0.89
+    },
+    {
+      "id": 50,
+      "audio_id": 50,
+      "category_id": 1,
+      "start_time": 0.0,
+      "end_time": 1.222721088435374,
+      "duration": 1.222721088435374,
+      "score": 0.92
+    },
+    {
+      "id": 51,
+      "audio_id": 51,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.82
+    },
+    {
+      "id": 52,
+      "audio_id": 52,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 5.000045351473923,
+      "duration": 5.000045351473923,
+      "score": 0.77
+    },
+    {
+      "id": 53,
+      "audio_id": 53,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.95
+    },
+    {
+      "id": 54,
+      "audio_id": 54,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 5.000045351473923,
+      "duration": 5.000045351473923,
+      "score": 0.94
+    },
+    {
+      "id": 55,
+      "audio_id": 55,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 5.000045351473923,
+      "duration": 5.000045351473923,
+      "score": 0.98
+    },
+    {
+      "id": 56,
+      "audio_id": 56,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.9
+    },
+    {
+      "id": 57,
+      "audio_id": 57,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 5.206802721088436,
+      "duration": 5.206802721088436,
+      "score": 0.91
+    },
+    {
+      "id": 58,
+      "audio_id": 58,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.83
+    },
+    {
+      "id": 59,
+      "audio_id": 59,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.87
+    },
+    {
+      "id": 60,
+      "audio_id": 60,
+      "category_id": 2,
+      "start_time": 0.0,
+      "end_time": 10.0,
+      "duration": 10.0,
+      "score": 0.97
+    }
+  ]
+}

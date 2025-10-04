@@ -1,0 +1,79 @@
+{
+  "accuracy": 0.7778,
+  "accuracy_percentage": 77.78,
+  "total_samples": 60,
+  "training_samples": 42,
+  "test_samples": 18,
+  "classes": [
+    "Marine Animals",
+    "Natural Sounds",
+    "Other anthropogenic",
+    "Vessels"
+  ],
+  "class_distribution": {
+    "Marine Animals": 15,
+    "Natural Sounds": 15,
+    "Other anthropogenic": 15,
+    "Vessels": 15
+  },
+  "feature_importance": {
+    "duration": 0.1845,
+    "rms_energy": 0.0196,
+    "zero_crossing_rate": 0.0713,
+    "spectral_centroid": 0.0528,
+    "spectral_bandwidth": 0.0434,
+    "spectral_rolloff": 0.0686,
+    "mfcc_0": 0.066,
+    "mfcc_1": 0.1235,
+    "mfcc_2": 0.0337,
+    "mfcc_3": 0.033,
+    "mfcc_4": 0.031,
+    "mfcc_5": 0.0266,
+    "mfcc_6": 0.0231,
+    "mfcc_7": 0.0245,
+    "mfcc_8": 0.0306,
+    "mfcc_9": 0.0394,
+    "mfcc_10": 0.0263,
+    "mfcc_11": 0.0705,
+    "mfcc_12": 0.0316
+  },
+  "classification_report": {
+    "Marine Animals": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "Natural Sounds": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 4.0
+    },
+    "Other anthropogenic": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1-score": 0.3333333333333333,
+      "support": 5.0
+    },
+    "Vessels": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 4.0
+    },
+    "accuracy": 0.7777777777777778,
+    "macro avg": {
+      "precision": 0.8333333333333333,
+      "recall": 0.8,
+      "f1-score": 0.7333333333333334,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 0.8518518518518517,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7259259259259259,
+      "support": 18.0
+    }
+  }
+}
